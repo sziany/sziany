@@ -28,11 +28,11 @@
 
   <g clip-path="url(#track)">
     <rect x="34" y="60" width="932" height="16" fill="#12293F"/>
-  <rect x="34.0" y="60" width="245.2" height="16" fill="#FFD93D"/>
-  <rect x="279.2" y="60" width="215.4" height="16" fill="#FF9F1C"/>
-  <rect x="494.5" y="60" width="204.1" height="16" fill="#12B7F5"/>
-  <rect x="698.6" y="60" width="128.9" height="16" fill="#2DD4BF"/>
-  <rect x="827.4" y="60" width="87.8" height="16" fill="#A78BFA"/>
+  <rect x="34.0" y="60" width="245.0" height="16" fill="#FFD93D"/>
+  <rect x="279.0" y="60" width="215.3" height="16" fill="#FF9F1C"/>
+  <rect x="494.3" y="60" width="204.5" height="16" fill="#12B7F5"/>
+  <rect x="698.7" y="60" width="128.8" height="16" fill="#2DD4BF"/>
+  <rect x="827.5" y="60" width="87.8" height="16" fill="#A78BFA"/>
   <rect x="915.3" y="60" width="50.7" height="16" fill="#64748B"/>
   </g>
 
