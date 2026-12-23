@@ -265,22 +265,10 @@ PROJECTS = [
         stars=2, accent="#FFD93D",
     ),
     dict(
-        title="Mirscope", en="Mirscope",
-        desc="本地优先的 AI Prompt 全景分析平台，对话数据默认不出本机",
-        tags=["TypeScript", "AI", "Local-first"],
-        stars=0, accent="#12B7F5",
-    ),
-    dict(
         title="WinNav", en="WinNav",
         desc="Rust 打造的桌面导航工具，把窗口、文件与命令收进一条入口",
         tags=["Rust", "Desktop", "CLI"],
         stars=0, accent="#FF9F1C",
-    ),
-    dict(
-        title="DeepForge", en="deepforge",
-        desc="沙盘推演，模拟预策事情走向 —— 动手之前先把事情走一遍",
-        tags=["Batch", "Simulation"],
-        stars=0, accent="#7DD3FC",
     ),
     dict(
         title="Project Manager", en="project_manager",

@@ -27,7 +27,6 @@
 晚上在编辑器里找乐子：把脑子里的小工具，真的做成能用的软件。
 
 - 🔭 **正在打磨** [垂钓鸭 ChuiDuck](https://sziany.github.io/chuiduck/) —— Chrome 插件 + Electron，让不写代码的人也能把网页重复劳动自动化
-- 🧠 **最近在折腾** [Mirscope](https://github.com/sziany/Mirscope) —— 本地优先的 AI Prompt 分析台，对话数据默认不出本机
 - 🦀 **顺手之作** [WinNav](https://github.com/sziany/WinNav) —— 用 Rust 写一个桌面导航工具，把窗口、文件与命令收进一条入口
 - 📄 **完整履历** —— 项目、证书与经历都整理在 [szy-resume.top](https://www.szy-resume.top/)
 
@@ -55,20 +54,8 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/sziany/Mirscope">
-    <img src="assets/projects/mirscope.svg" width="100%" alt="Mirscope" />
-  </a>
-</div>
-
-<div align="center">
   <a href="https://github.com/sziany/WinNav">
     <img src="assets/projects/winnav.svg" width="100%" alt="WinNav" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/sziany/deepforge">
-    <img src="assets/projects/deepforge.svg" width="100%" alt="DeepForge" />
   </a>
 </div>
 
