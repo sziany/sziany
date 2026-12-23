@@ -24,7 +24,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "assets")
-USER = "mrsongzhaoyang"
+USER = "sziany"
 
 LINE = "#1E3A5F"
 GOLD = "#FFD93D"

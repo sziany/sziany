@@ -13,8 +13,8 @@
 
 <div align="center">
   <a href="https://www.szy-resume.top/"><img alt="个人主页" src="https://img.shields.io/badge/PORTFOLIO-szy--resume.top-FFD93D?style=for-the-badge&labelColor=0B1C30" /></a>
-  <a href="https://mrsongzhaoyang.github.io/chuiduck/"><img alt="垂钓鸭" src="https://img.shields.io/badge/PRODUCT-ChuiDuck-FFD93D?style=for-the-badge&labelColor=0B1C30" /></a>
-  <a href="https://github.com/mrsongzhaoyang?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-mrsongzhaoyang-FFD93D?style=for-the-badge&labelColor=0B1C30&logo=github&logoColor=FFD93D" /></a>
+  <a href="https://sziany.github.io/chuiduck/"><img alt="垂钓鸭" src="https://img.shields.io/badge/PRODUCT-ChuiDuck-FFD93D?style=for-the-badge&labelColor=0B1C30" /></a>
+  <a href="https://github.com/sziany?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-sziany-FFD93D?style=for-the-badge&labelColor=0B1C30&logo=github&logoColor=FFD93D" /></a>
 </div>
 
 <div align="center">
@@ -26,9 +26,9 @@
 白天在数据里找答案：写 SQL、搭指标，把一堆表格变成能看的结论。
 晚上在编辑器里找乐子：把脑子里的小工具，真的做成能用的软件。
 
-- 🔭 **正在打磨** [垂钓鸭 ChuiDuck](https://mrsongzhaoyang.github.io/chuiduck/) —— Chrome 插件 + Electron，让不写代码的人也能把网页重复劳动自动化
-- 🧠 **最近在折腾** [Mirscope](https://github.com/mrsongzhaoyang/Mirscope) —— 本地优先的 AI Prompt 分析台，对话数据默认不出本机
-- 🦀 **顺手之作** [WinNav](https://github.com/mrsongzhaoyang/WinNav) —— 用 Rust 写一个桌面导航工具，把窗口、文件与命令收进一条入口
+- 🔭 **正在打磨** [垂钓鸭 ChuiDuck](https://sziany.github.io/chuiduck/) —— Chrome 插件 + Electron，让不写代码的人也能把网页重复劳动自动化
+- 🧠 **最近在折腾** [Mirscope](https://github.com/sziany/Mirscope) —— 本地优先的 AI Prompt 分析台，对话数据默认不出本机
+- 🦀 **顺手之作** [WinNav](https://github.com/sziany/WinNav) —— 用 Rust 写一个桌面导航工具，把窗口、文件与命令收进一条入口
 - 📄 **完整履历** —— 项目、证书与经历都整理在 [szy-resume.top](https://www.szy-resume.top/)
 
 ## 技术栈
@@ -49,31 +49,31 @@
 ## 代表作品
 
 <div align="center">
-  <a href="https://github.com/mrsongzhaoyang/chuiduck">
+  <a href="https://github.com/sziany/chuiduck">
     <img src="assets/projects/chuiduck.svg" width="100%" alt="垂钓鸭 ChuiDuck" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/mrsongzhaoyang/Mirscope">
+  <a href="https://github.com/sziany/Mirscope">
     <img src="assets/projects/mirscope.svg" width="100%" alt="Mirscope" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/mrsongzhaoyang/WinNav">
+  <a href="https://github.com/sziany/WinNav">
     <img src="assets/projects/winnav.svg" width="100%" alt="WinNav" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/mrsongzhaoyang/deepforge">
+  <a href="https://github.com/sziany/deepforge">
     <img src="assets/projects/deepforge.svg" width="100%" alt="DeepForge" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/mrsongzhaoyang/project_manager">
+  <a href="https://github.com/sziany/project_manager">
     <img src="assets/projects/project_manager.svg" width="100%" alt="Project Manager" />
   </a>
 </div>
@@ -94,8 +94,8 @@
 
 <div align="center">
   <a href="https://www.szy-resume.top/"><img alt="个人主页" src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-szy--resume.top-0B1C30?style=flat-square&labelColor=FFD93D" /></a>
-  <a href="https://mrsongzhaoyang.github.io/chuiduck/"><img alt="垂钓鸭" src="https://img.shields.io/badge/%E5%9E%82%E9%92%93%E9%B8%AD-ChuiDuck-0B1C30?style=flat-square&labelColor=FFD93D" /></a>
-  <a href="https://github.com/mrsongzhaoyang"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-mrsongzhaoyang-0B1C30?style=flat-square&labelColor=FFD93D&logo=github&logoColor=0B1C30" /></a>
+  <a href="https://sziany.github.io/chuiduck/"><img alt="垂钓鸭" src="https://img.shields.io/badge/%E5%9E%82%E9%92%93%E9%B8%AD-ChuiDuck-0B1C30?style=flat-square&labelColor=FFD93D" /></a>
+  <a href="https://github.com/sziany"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-sziany-0B1C30?style=flat-square&labelColor=FFD93D&logo=github&logoColor=0B1C30" /></a>
 </div>
 
 <div align="center"><br/>

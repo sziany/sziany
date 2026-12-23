@@ -35,7 +35,7 @@ def fetch(url: str, data: bytes | None = None, headers: dict | None = None,
 
 
 def github_markdown(text: str) -> str:
-    payload = json.dumps({"text": text, "mode": "gfm", "context": "mrsongzhaoyang"}).encode()
+    payload = json.dumps({"text": text, "mode": "gfm", "context": "sziany"}).encode()
     body = fetch(
         "https://api.github.com/markdown",
         data=payload,
@@ -73,7 +73,7 @@ def main() -> None:
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>README 预览 · mrsongzhaoyang</title>
+<title>README 预览 · sziany</title>
 <style>
 /*__GITHUB_MD_CSS__*/
 </style>
@@ -92,7 +92,7 @@ def main() -> None:
 </head>
 <body>
 <div class="page">
-  <div class="repo-head"><b>mrsongzhaoyang</b> / <b>mrsongzhaoyang</b> <span style="border:1px solid #30363d;border-radius:2em;padding:0 7px;font-size:12px">Public</span></div>
+  <div class="repo-head"><b>sziany</b> / <b>sziany</b> <span style="border:1px solid #30363d;border-radius:2em;padding:0 7px;font-size:12px">Public</span></div>
   <div class="box">
     <div class="box-head"><span>📄</span> README.md</div>
     <article class="markdown-body">
